@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -163,7 +163,7 @@
             }
           },
           {
-            "id": "e0c7a13e86624a7b",
+            "id": "e0232d11612d62fc",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -239,7 +239,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Setting/Precursors.md",
+                "file": "Setting/Institutions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -266,10 +266,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "322c11a56477dd9f",
+  "active": "5baeebe1c829728c",
   "lastOpenFiles": [
-    "Setting/Sapients.md",
     "Setting/Precursors.md",
+    "Setting/Sapients.md",
     "PCG/System PCG.md",
     "PCG/Settlement PCG.md",
     "PCG/Sector PCG.md",

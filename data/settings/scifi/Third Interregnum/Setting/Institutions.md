@@ -1,4 +1,6 @@
 
+
+
 ### The Guild of Hunters
 
 * began during the First Imperium as a branch of the theo-state rooting out heretics.  Survived the fall of the empire as an independent force.
@@ -138,3 +140,14 @@ Precursor / Psi cults
 	* its self-declared inquisition hunts and assassinates psi and xeno users
 
 Bio-swarm cult / Multi-Gaian Eco religion?
+
+
+pirate cult of servants / worshippers of a mad AI
+* the AI is one of the 2nd empire maestros whose leash was loosened toward the end to cover for the failing economic situation
+* all are "debt-bound", required to pay funds to support a regime long gone
+	* thus endless theft and piracy
+	* new members can be sworn in, spending their signing bonus and then indebted forever
+* its like a company store that can sell you immortality and wondrous artifacts on an endless installment plan
+	* fail, and all that you have and are will be repossessed, your husk used for labor
+	* ghoultech but without the slaughter, somehow managed via godmind insight.  but when you stop paying, you suffer the same kind of breakdown
+
