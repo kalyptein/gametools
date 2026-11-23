@@ -63,8 +63,9 @@
     "//PCG",
     "//Maps",
     "//Magic",
-    "//Rules/Rules/Characters",
-    "//Rules/Rules/Magic"
+    "//Rules/Rules/Magic",
+    "//Rules/Rules/Characters/Rules/Characters/Classes",
+    "//Rules/Rules/Characters"
   ],
   "expandFolderOnClick": true,
   "spacesFolder": "Tags",

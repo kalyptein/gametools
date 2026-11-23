@@ -10,6 +10,7 @@
 * For adventurers, stats range from 3 to 18 (may go higher for monsters).
 * Stat MOD = (stat value - 10) / 2, rounding down (-4 to +4)
 	* STR, DEX, CON, INT, WIS, CHA
+* +(MOD ≥ X) = +1 if MOD is greater than or equal to X
 * Stats can take damage from various effects (poison, magic, wounds, etc).
 	* This can cause a stat's MOD to change, as well as other things calculated from it.
 * Note
@@ -92,9 +93,9 @@ Trained
 #### Attack Bonus
 
 * Stat bonus (max +4) + class bonus (if any).
-	* Forceful (including forceful thrown): +STR (+1 if DEX >= +1)
-	* Finesse (including finesse thrown): +DEX (+1 if STR >= +1)
-	* Missile (including finesse thrown): +WIS (+1 if DEX >= +1)
+	* Forceful (including forceful thrown): +STR + (DEX ≥ +1)
+	* Finesse (including finesse thrown): +DEX + (STR ≥ +1)
+	* Missile (including finesse thrown): +WIS + (DEX ≥ +1)
 * If multiple options apply (e.g. Missile or Finesse for Finesse Thrown weapon or Forceful or Finesse for a Forceful/Finesse Melee weapon), use the best bonus.
 #### Defense Bonus
 
@@ -104,6 +105,48 @@ Trained
 * Heavy armor: +DEX+2 (min +4)
 	* +(LVL+4) to Guard
 * Shield: +2
+
+
+innate defense idea: class-based defense bonus
+* none (mage, friar): +0 | +DEX
+	* (actually, friar gets their holy protection)
+* low (rogue, bard, hunter, enchanter, etc): +2 | +DEX
+* high (fighter, knight, cleric): +4
+* shield: +2
+
+armor
+* unarmored / light (cloth/leather)
+	* can sheer climb, can use trained stealth
+* armored
+	* +1 HP / Level (classes w/ d8 HD actually have d6 and armor prof)
+		* +STR | CON + LVL
+	* treat as at least Medium Load ??? or duplicate the can't sheer climb and +D to swim (so that hurling aside gear to flee might get you down to light load?)
+* heavily armored
+	* +2 HP / Level (classes w/ d8 HD actually have d6 and armor prof)
+		* +STR + CON + Level
+	* treat as at least Medium Load
+	* can't swim, can't use trained stealth
+* 
+* ??? everyone has d6 HD, even mages (or they still have d4?)
+* a class either has armor prof or not; those with it can wear any kind of armor
+
+* Light Load
+	* +A to outrun / out-maneuver those w/ heavier loads or who are a larger size than you.
+* Medium Load (requires a backpack or similar container(s) to carry this much)
+	* can't sheer climb, +D to swim
+* Heavy Load (requires a backpack and likely additional rope, sacks, etc)
+	* 
+	* All Stowed items become Packed.
+	* Can't swim or sheer climb, +D to stat checks, attacks, resists, and casting, but not defense.
+* Overburdened
+	* Greater than a Heavy Load.
+	* Can only stagger slowly under the load.  Can't take most actions, and +D to any you can.  Vulnerable to all physical damage and effects.  Automatically fail STR and DEX resist checks.
+
+
+
+simpler fray / shock
+* if you can't hit any targets with your attack roll, deal half your static damage bonus (thus as if you rolled a d0 and got a 0) to the lowest defense target as long as your attack bonus is at least equal to its defense bonus (so if a 10 would hit)
+
 
 
 fray
@@ -121,6 +164,22 @@ fray
 	* 
 
 
+* weapon mastery: (LVL+1) to attack and damage
+	* also factor in +1 atk/dmg downtime training, and +2 die steps of damage.  for d12 weapons, just turns into more +1s to damage (d12+1, d12+2, etc)
+* everyone gets cleave; you make your attack and then can distribute your damage as you wish across any targets in reach that you beat the defense of (redirecting overkill damage to other targets)
+	* you can split up damage in non-lethal ways, perhaps to deliver riders to more targets?  some riders might have limits, like poison or a spell discharging only affect the first target hit?
+
+initiative
+* party rolls d10.  compares vs enemy's static ish DC.
+	* actions will apply a speed factor to the base roll.  values equal or below the enemy ish go first, then the enemies, then anyone slower
+	* freely decide what you want to do (don't need to declare casting or anything) and add it's speed factor.
+		* reactive stuff (dodging, etc): +0
+		* attacks: weapon's base max damage / 2 (e.g. dagger = 2, longsword = 4)
+			* improved damage dice don't slow you down
+		* spells: spell's tier
+		* movement: +4-DEX
+
+
 #### Hit Points
 
 * Total HP= (max of 1dHD) + CON + (level-1)dHD
@@ -134,9 +193,9 @@ Max Casting Tier
 
 Casting Bonus
 * Stat bonus portion of casting bonus max +4; class bonus is added after.
-	* Arcane: INT + 1 if WIS | CHA >= +1
-	* Holy: CHA + 1 if WIS >= +1
-	* Faerie: CHA + 1 if INT | WIS | CON >= +1
+	* Arcane: INT + (WIS | CHA ≥ +1)
+	* Holy: CHA + (WIS ≥ +1)
+	* Faerie: CHA + (INT | WIS | CON ≥ +1)
 
 ## Miscellaneous
 ---

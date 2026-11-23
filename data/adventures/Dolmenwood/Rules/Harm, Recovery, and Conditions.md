@@ -85,6 +85,24 @@ Vulnerability to X [Y]
 
 
 
+simpler wound idea
+* when you fail to soak all damage with hp: 
+	* gain (unsoaked damage / 10, rounded up) deathmarks
+	* roll (deathmarks)d6 - CON
+		* if you soak some but not all damage with hp, subtract the soaked damage from the wound roll
+* outcome
+	* 0-: no additional effect
+	* 1-4: knock: immediate / short term effects (stagger, fatigue, concussion, etc)
+		* might include dropping or instability
+	* 5-10: wound (lingering effects, longer to heal
+		* includes dropping, unstable
+	* 11+) mortal wound (down and dying)
+		* instant death, dead man walking, fast bleed out
+* 
+* remove 1 deathmark with each long rest (this is independent of the healing of wounds)
+	* or it requite extra ration to clear 1, include of healing Grit or removing Fatigue?
+
+
 
 
 

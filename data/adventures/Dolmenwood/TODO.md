@@ -1,3 +1,36 @@
+
+
+The Nag-Lord
+* not just a devil.
+* once, a faerie lord (or someone?) paid the Teind to hell with seven unicorns.  For this, they paid for seventy years, not just seven (or maybe 49, 7 x 7).  The unicorns were horrifically corrupted and melded into the grotesque Nag-Lord, set upon a baronial throne of hell.
+* With its spiritual ties to Dolmenwood, it was able to return there, as other devils could not, and now seeks to spread corruption.
+* 
+* who gave up the unicorns?  It should one of the established fey.  Were they pressured in some way, offering this prize to save kin or someone else?
+
+The Duke, the Oubliette and the Thing Within
+* the bishop knows of it.  so he's "okay" with it, on some level?
+* 
+* the curse
+	* the being must drink royal blood from every a generation, or the pact / binding is broken
+	* doesn't have to be the eldest, or a daughter, but once there is a new generation, it's demands and pushing and cage rattling begin, as the bond slowly loosens, and so it often is given an elder child.
+* what does the duke's line get?
+	* occult legitimacy?  the elemental and fey powers of the land accept their rule?
+		* the foundations of Castle Brackenwold are said to be older than the presence of man, so perhaps fey?
+	* augmented authority to keep their rule going, despite all the jockeying and threats?
+	* keeping the terrible threat bound / asleep?
+		* perhaps the church condones this, because it cannot destroy or bind the creature itself, and the alternative is devastation
+	* payment to a fey of some other debt
+		* good harvests, wealth, luck, military success, longevity
+		* maybe the children aren't killed, but used by the fey to pay the Teind, so they could actually be rescued?
+
+
+A quest and content to weave through dolmenwood
+https://whosemeasure.blogspot.com/2025/11/the-great-dolmenwood-treasure-hunt-part.html
+https://whosemeasure.blogspot.com/2025/12/the-great-dolmewood-treasure-hunt-part.html
+https://whosemeasure.blogspot.com/2025/12/the-great-dolmenwood-treasure-hunt-part.html
+https://whosemeasure.blogspot.com/2025/12/the-great-dolmenwood-treasure-hunt-part_7.html
+
+
 RedMage - Dolmendark bestiary conversion
 https://www.youtube.com/watch?v=KCxsmjIPDzc&list=PLM7pFwnjJQCdGGiyzPcok6pKsZZr7dMaN&index=2&t=4s
 
