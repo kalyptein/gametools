@@ -50,7 +50,9 @@
     "//Setting/Setting/The World",
     "//Setting/Setting/PCG",
     "//Setting/Setting/Ascendants",
-    "//Setting/Setting/History"
+    "//Setting/Setting/History",
+    "//Setting/Setting/Bestiary/Setting/Bestiary/Elder Races",
+    "//Setting/Setting/Bestiary/Setting/Bestiary/Mortals"
   ],
   "expandFolderOnClick": true,
   "spacesFolder": "Tags",

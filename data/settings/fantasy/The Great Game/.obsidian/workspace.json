@@ -81,14 +81,12 @@
             "id": "b257f81ceaec7308",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "mk-space",
               "state": {
-                "file": "Setting/Ascendants/Ascendant Beings.md",
-                "mode": "source",
-                "source": false
+                "path": "Setting/Bestiary/Mortals"
               },
               "icon": "lucide-file",
-              "title": "Ascendant Beings"
+              "title": "Mortals"
             }
           },
           {
@@ -205,7 +203,7 @@
             }
           },
           {
-            "id": "faab3991e366eb56",
+            "id": "df18608c33085278",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -281,7 +279,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Setting/Ascendants/Ascendant Beings.md",
+                "file": "Setting/Bestiary/Mortals/Mortals.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -308,10 +306,22 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b257f81ceaec7308",
+  "active": "cd0c2a2275d3bb92",
   "lastOpenFiles": [
-    "Setting/Ascendants/Ghul Ascendants.md",
+    "Setting/Bestiary/Others.md",
+    "Setting/Bestiary/Elder Races/Elder Races.md",
+    "Setting/Bestiary/Elder Races",
+    "Setting/Bestiary/Bestiary.md",
+    "Setting/Bestiary/Undead.md",
+    "Setting/Bestiary/Elder Races/The Elder Races.md",
+    "Setting/Bestiary/Demons.md",
+    "Setting/Ascendants/Demon Princes.md",
     "Setting/Ascendants/Ascendant Beings.md",
+    "Setting/Bestiary/Elder Races/Djinn.md",
+    "Setting/Bestiary/Elder Races/Ghūl.md",
+    "Setting/Ascendants/Malakim Ascendants.md",
+    "Setting/Bestiary/Elder Races/Malākim.md",
+    "Setting/Ascendants/Ghul Ascendants.md",
     "Cosmology/Power.md",
     "Setting/History/The Turning Age.md",
     "Setting/History/The Age of the First Dawn.md",
@@ -322,20 +332,9 @@
     "Setting/History/Timeline.md",
     "Setting/Mortals/Dwarves.md",
     "Setting/Mortals/Goblins.md",
-    "Setting/Bestiary/Demons.md",
     "Setting/Mortals/Orcs.md",
-    "Setting/Bestiary/The Elder Races.md",
     "Cosmology/The Unseen World.md",
     "Setting/Mortals/Fey.md",
-    "Setting/History/The Elder Age.md",
-    "Setting/Bestiary/Dragons.md",
-    "Setting/Mortals/Humans.md",
-    "Setting/Mortals/Cambions.md",
-    "Setting/History/The Age of Twilight.md",
-    "Setting/History/The Age Before.md",
-    "Setting/Bestiary/Others.md",
-    "Setting/Bestiary/Nightmares.md",
-    "Setting/Bestiary/Undead.md",
     "Setting/History",
     "Setting/Ascendants",
     "Setting/The World",
@@ -344,7 +343,6 @@
     "Cosmology",
     "Tags",
     "Setting",
-    "Setting/Setting - World",
-    "Setting/PCG"
+    "Setting/Setting - World"
   ]
 }
