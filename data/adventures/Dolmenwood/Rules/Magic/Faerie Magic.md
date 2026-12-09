@@ -42,7 +42,7 @@ Notes
 * Knave's and Knight's Crests are physical items and can be lost.  Multiple Knave Crests and/or multple Knight's Crests only count as one of their type, but offer redundancy.
 * All permanent magic items tied to a Faerie Realm, preexisting or self-crafted, count as Crests of a rank commensurate with their power.
 * To "possess" a Knave's or Knight's Crest, it can be physically on you, or safely ensconced in your sanctum (home, etc) or a trove untouched by any other.
-* Faerie are bound to their rank, and cannot hold or bestow a Crest of another rank, nor compel a subordinate to give one.
+* Faerie are bound to their rank, and cannot hold or bestow a Crest of another rank, nor compel a subordinate to give one (they may bargain generously for it).
 * If you have more than 5 Realm Crests for a Realm, additional gifts from it will find their way to you: retainers, demesnes, items, boons, etc.
 
 #### Free Crests
@@ -232,8 +232,8 @@ Usage by Level
 ### Word Given
 
 - Glamour, Until ended, A Close pair of people
-- Parties (possibly including you) make a willing agreement and you invoke this glamour as you witness it.
-	- If any party knowingly breaks the agreement, you and all participants know who, but not how.  If they broke it and only realize later, the awareness occurs then.
+- Parties (possibly including you) make a willing, meaningful agreement and you invoke this glamour as you witness it.
+	- If any party knowingly breaks the agreement, you and all participants know who, but not how.  If they broke it accidentally and only realize later, the awareness occurs then.
 	- If the deal is completed / obviated / waived, you and all participants know it, and the glamour ends.
 
 ## The List of Runes
@@ -278,8 +278,9 @@ Gloom
 
 * Lesser
 * Choose 1:
-	* (1 hour, A Near area within Far) A cloud of darkness manifests, overcoming natural light and extinguishing campfire-sized mundane flames within it.
+	* (1 hour, A Near area within Far) A cloud of darkness manifests, overcoming natural light and extinguishing campfire-sized mundane flames within.
 	* (Focus (round), A Nearby creature) The target is blinded.
+	* (Instant) Attempt to dispel light magic.
 
 All The World's Whispers
 
@@ -315,7 +316,7 @@ Blossom's Nectar
 Cleansing Draught
 
 * Greater, until consumed or 1 day, A Close vessel
-* Summons nectar like the Lesser Rune, but whose use also acts like the miracle Cure Affliction.
+* Summons nectar like the Lesser Rune, whose use also acts like the miracle Cure Affliction.
 
 Unravel Death
 
@@ -375,7 +376,7 @@ Creeping Frost
 Borrowed Phantom
 
 * Lesser, Focus (10 minutes), Far
-* You plunk from dream an illusory creature, object, or scene.  It looks, sounds, and smells real, but is harmless and revealed as false upon touch.  It must be of something that someone, somewhere, has dreamed of before (which is most things).
+* You pluck from dream an illusory creature, object, or scene.  It looks, sounds, and smells real, but is harmless and revealed as false upon touch.  It must be of something that someone, somewhere, has dreamed of before (which is most things).
 	* If suspicious, a creature can inspect the illusion at a distance and make an opposed roll of WIS against your CHA.  Success allows them to spot subtle tells of its unreality.
 
 Summon Dreamling
@@ -392,7 +393,7 @@ Summon Dreamling
 Dream Ship
 
 * Mighty, until arrival, a Near-width volume within Far
-* You call the White Ship of Dreams, a magnificent phantasmagoric galleon, can sail anywhere in the cosmos.  It arrives shortly thereafter, sailing down from the sky, or even appearing within a deep cavern or interior hall vast enough to fit it.
+* You call the White Ship of Dreams, a magnificent phantasmagoric galleon, that can sail anywhere in the cosmos.  It arrives shortly thereafter, sailing down from the sky, or even appearing within a deep cavern or interior hall vast enough to fit it.
 * It takes on the caster and companions and bears them to another destination.
 	* The voyagers enjoy luxurious hospitality from the Captain, and behold many wondrous sights as they travel.  The voyage appears to take 1d6 hours, but only 10 minutes pass in the world.
 	* The ship can reach anywhere on Earth and such distant lands as the domains of Faerie, the reaches of Hell, and the City of Brass.  Only Heaven itself, the Hearts of the Faerie Realms, and places warded by mighty magics, are beyond reach.
@@ -461,7 +462,7 @@ Tree of Life
 
 * Mighty, until consumed or 1 day, A Close tree
 * In the innermost garden of Gladding-Gloam is a cutting from the Tree of Life from the Garden of Eden. A fruit from that cutting sprouts on a tree you touch.
-	* The fruit remains fresh and potent for a day.  Eating it heals all physical injury, restores maimed limbs, cures disease, clarifies the mind of madness (so one knows good and evil once more), and restores 20 years of life.
+	* The fruit remains fresh and potent for a day.  Eating it heals all physical injury and maiming, cures disease, purges poison, clarifies the mind of madness (so one knows good and evil once more), and restores sapped vitality (fatigue, life drain, etc).
 
 ### The Horned Rune
 
@@ -510,7 +511,7 @@ Summon Wild Hunt
 Guest Room
 
 * Lesser, 1 day, A Close solid surface (wall, rock, tree, etc)
-* You open a door to one of the unoccupied rooms in the outer wings of the Silent Manse of Absynthe.  The door remains where you conjured it, and is invisible from the mortal side if closed.  As long as you don't open the door(s) leading further into the Manse, nothing from the Manse will enter.
+* You open a door to one of the unoccupied rooms in the outer wings of the Silent Manse of Absynthe.  The door remains where you conjured it, invisible from the mortal side while closed.  Unless you open the door(s) leading further into the Manse, nothing from the Manse will enter.
 	* The contents and type of room (bedroom, dining room, storage hall, sitting room, etc) is random.  
 
 Many Doors
@@ -519,7 +520,7 @@ Many Doors
 * While within the Manse, you can try to find hidden doors back to the mortal world.  Choose your destination hex in the mortal world.  Each area of the Manse explored has a cumulative 10% chance (+5% per depth) to hold a door to your destination (emerging in a random place).  Once closed or unattended in the mortal world, it vanishes.
 	* On a roll of 91+, you thought it was the right door, but discover it went somewhere else after passing through.
 
-Eternal Guest
+Unwilling Guest
 
 * Mighty, Permanent / A year and a day, Nearby creature(s)
 * A single target is cursed to wander the darkened halls of Absynthe for all their days, or many  targets you choose are cursed for a year and a day.  Door(s) open, swallowing them up.
@@ -824,7 +825,7 @@ Corner Seat
 Palanquin
 
 * Greater, Casting (1 minute), Nearby
-* A palanquin born by costumed and perfumed servants arrives to bear you and up to 6 companions to the Baths and back once you are refreshed.
+* A palanquin born by costumed and perfumed servants arrives to bear you and up to 6 companions to the Baths, and back once you are refreshed.
 
 ### The Rune of As You Wish
 

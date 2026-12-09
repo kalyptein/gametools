@@ -38,7 +38,7 @@ Unholy
 - Each Saint is known for their signature miracle.  
 	- A holy caster can attune to the saint and gain permanent access to it by:
 		- Spending a night's vigil at their shrine (which must be in good, sanctified order).
-		- Retrieving one of their relics and restore it to Church hands to serve the faithful.
+		- Retrieving one of their relics and restoring it to Church hands to serve the faithful.
 		- Walking in the saint's footsteps, emulating their signature trial or suffering.
 		- Facing serious hardship in worthy service to someone associated with the saint (keepers of their shrine, people or places they are a patron of, etc).
 			- "Hardship" is relative to someone who could perform the miracle (e.g. Holy Fire is Tier 5, so it would require a deed worthy of a 9th level hero).
@@ -177,10 +177,10 @@ Creating Blessed Materials
 	* The halo's nature grants insight into the nature and quality of the evil.
 		* Unholy beings, and mortals granted a significant degree of their evil power.
 		* Evil enchantments which inflict prolonged suffering, draw upon or summon unholy beings, or violate natural or divine law.
-		* Evil intentions, such as imminent intent to harm, rob, despoil, coerce, deceive, manipulate, or spy upon.  The specific intent not revealed.
+		* Evil intentions, such as imminent intent to, or routine practice of, harm, rob, despoil, coerce, deceive, manipulate, or spy upon.  The specific intent not revealed.
 		* Non-moral beings are incapable of evil.
 	* You must see the evil to glean its nature; you can sense the presence of hidden or ethereal evils but not directly perceive or locate them.  Sufficient magic may conceal evil.
-* Ritual (1 Turn)
+* Ritual (10 minutes)
 	* Enchants an object or area of Near size so that the area Close by is scrutinized by Detect Evil.  If it senses something the invoker would wish to be warned of, an angelic horn sounds, audible up to 10 miles to the caster and those they would wish to hear it (waking them instantly, if slumbering).
 
 #### Detect Magic
@@ -222,9 +222,10 @@ Creating Blessed Materials
 
 - St Gretchen’s Sublimation
 - The sound of distant goat bells echoes; choose 1:
-	- (Instant, Close to a point Nearby) Spoiled, rotten, contaminated, or poisoned food, drink, or water sources is rendered wholesome.
+	- (Instant, Close to a point Nearby) Spoiled, rotten, contaminated, or poisoned food, drink, or water sources are rendered wholesome.
 	- (1 week, a Close organic object): the target (a corpse, side of beef, cask of beer, etc) does not naturally decompose or spoil.
-	- (Sustain (10 min), Nearby you) The air around you is cleansed of is cleansed of gas, dust, spores, smoke and other contaminants.  Insects and other small vermin under of Level < your LVL flee the area.
+	- (Sustain (10 min), Nearby you) The air around you is cleansed of is cleansed of gas, dust, spores, smoke and other contaminants.  Insects and small vermin flee the area.
+		- P [LVL+1] vs R [Level]
 
 #### Sanctuary
 
@@ -272,6 +273,9 @@ Creating Blessed Materials
 	* (Sustain (1 hour)) the moving parts of up to a Large object, or a portion of a larger one, seize up (hinges, lock, wheels, knots) and it acts as if fused into a single piece.
 	* (Focus (round)) Paralyzes a humanoid of up to Level 4.
 		* Cast as T5: affects any being.  If Level 9+, they may roll STR | CHA DC (your last invocation check result) to end the spell.
+		* 
+		* instead of paralysis, can't move from the spot or do harm (by weapon or spell), can still defend itself
+			* maybe chains shoot out an grasp?
 
 #### Holy Panoply
 
@@ -289,7 +293,7 @@ Creating Blessed Materials
 - T2, 1 hour
 - A cherub-like apparition of the infant St Keye hovers beside you, visible to all, pointing in the direction of an inanimate object you name upon invocation.
 	- The object can be a general class (a stairway, an altar, a key, etc.), and you will be led to the nearest such match.
-	- To find a specific object, you must clearly visualize it, based on personal experience or a very detailed description or illustration, or have an sympathetic connection to it (a door to find a key, a thread to find a garment, an author to find their letter, etc).
+	- To find a specific object, you must clearly visualize it, based on personal experience or a detailed description or illustration, or have an sympathetic connection to it (a door to find its key, a thread to find its garment, an author to find their letter, etc).
 
 #### Morass
 
@@ -309,8 +313,9 @@ Creating Blessed Materials
 - The Abjuration of St Signis
 - Raising a finger to your lips, you whisper a hushed prayer to St Signis the Silent.  Choose 1:
 	- (Focus (10 minutes), A Nearby creature or point within Far) You silence undesired noise within the area, which moves if cast around a creature.  Magical incantations cut through the silence.
-		- e.g. allow speech up close but keep it carrying afar, quell thunder or deathly wails, hush the footsteps of your companions, silence a guard's cries of alarm, etc.
+		- e.g. allow speech up close but keep it carrying afar, quells thunder or deathly wails, hushes the footsteps of your companions, silences a guard's alarm call, etc.
 	- (Focus (round), A being within Far) You silence the target, making them unable to speak, including the casting of spells.
+		- P vs R?
 
 #### Speak With Animals
 
@@ -318,7 +323,7 @@ Creating Blessed Materials
 - T2, 1 hour, Self
 - Animals prick up their ears to the lilting words of this prayer, and you can speak with them, including giant animals and monsters with at least one animal feature.
 	- Mundane animals are calm in you presence unless spooked by your manner, or the presence of companions.
-	- Animals may be persuaded to perform a service, within their comprehension and comfort. Already friendly animals are eager to help, while indifferent ones may be bribed.
+	- Animals may be persuaded to perform a service, within their comprehension and comfort. Already friendly animals are eager to help, while indifferent ones might be bribed.
 
 ### Tier 3
 ---
@@ -344,7 +349,7 @@ Creating Blessed Materials
 #### Command
 
 - St Ingrid’s Admonition
-- T3, Focus (round), a Nearby sapient target able to understand your words
+- T3, Focus (round), a Nearby sapient target able to understand your speech
 - You issue a one-word command charged with holy power.
 	- e.g. flee, kneel, back, stop, disarm, leave, etc.
 	- If the creature is in immediate danger due to obeying, it may roll CHA vs your last casting check, with success ending the spell.
@@ -377,16 +382,14 @@ Creating Blessed Materials
 		- Clarity (1 hour): unholy creatures within suffer -2 to checks and defense.  Allies have Resistance to fear, charm, confusion, and similar mental disorders.  Invisible things within the light are revealed.
 	- Dispel (Instant): darkness magic from a source up to Level 10 is dispelled or countered.
 	- Banish (Instant): an otherworldly being (demon, faerie, ghost, magically summoned/created) of up to Level 6 is cast back to its realm.
-	- Blind (Focus (round)): the light blazes in the target's eye, blinding them.
+	- Blind (Focus (round)): the light blazes in the target's eyes, blinding them.
 
 #### Plague of Locusts
-
-As Swarm (Witch 3) or Locusts (Druid 3)
 
 - The Amity of St Cornice
 - T3, the area Nearby a Far point
 - Choose 1:
-	- Swarm (Focus (round)): Biting locusts fill the area.  Those that start a turn within are blinded and deafened by the press, and take 2d6 damage.  Tasks requiring any clarity, such as spellcasting, take +D.
+	- Swarm (Focus (round)): Biting locusts fill the area.  Those within are blinded by the swarm, deafened by its noise, and have +D to tasks requiring clarity (e.g. casting).  Those starting a turn within take 2d6 damage.
 	- Infestation (1 week): a domicile, field, or similar area is infested with ravenous locusts.  Their bites are merely aggravating, but they consume food and clothing, gnaw wood, panic animals, foul water, and drive people to tearful distraction with their din.
 
 #### Remove Curse
@@ -406,8 +409,8 @@ As Swarm (Witch 3) or Locusts (Druid 3)
 * The Counsel of St Willofrith
 * T3, 10 minutes, a Close corpse, bodily remnant, prize possession, or grave
 * The dead spirit tied to the subject is recalled from the Hereafter to answer 3 questions.
-	* The dead may not speak of the afterlife, and have only what knowledge they did in life (including languages).  They may lie, or refuse to speak, but might be cajoled into cooperation.  A spirit's answer may be terse or loquacious, as it wishes.
-	* A spirit can only be called back once by a given invoker.
+	* The dead may not speak of the afterlife, and have only what knowledge they did in life (including languages).  They may lie or refuse to speak, but might be cajoled into cooperation.  A spirit's answer may be terse or loquacious, as it wishes.
+	* A spirit can only be called back once a year.
 
 #### Ward Against Frost, Fire, and Storm
 
@@ -496,7 +499,7 @@ As Swarm (Witch 3) or Locusts (Druid 3)
 - The Charity of St Esther
 - T5, Focus (round), A close creature
 - Accompanied by the sound of a hound’s bark, a single living creature is blessed.  Their Grit cannot be reduced below 1 and they have Resistance to all things while the spell lasts.
-	- An collapsed subject is restored to 1 Grit and rises to their feet.  A subject that has died within the last hour rises too, but falls dead again when the spell ends.
+	- An fallen subject is restored to 1 Grit and instantly rises to their feet.  A subject that has died within the last hour rises too, but falls dead again when the spell ends.
 
 #### Restore Life and Limb
 

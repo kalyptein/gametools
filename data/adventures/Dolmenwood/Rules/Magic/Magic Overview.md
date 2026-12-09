@@ -1,5 +1,17 @@
 
 
+* Dispelling / Countering, Magic Contest
+* 2d6 of Guard healing can be traded (pre roll) to remove a temp condition
+* power vs resistance, effect: none, limited, full
+* "X time, or until tested. then Y": durations that last a long time until put under stress, at which point their duration drops (maybe focus, etc)
+* Cure: 
+	* Particularly dire afflictions may require additional measures, along with the miracle: sufficient invoker Level, a particular holy site/time, undertaking of a quest or pilgrimage, application of holy oil, a special herb, a series of repeat invocations and/or victim stat checks, etc.
+
+
+
+
+
+
 ## Spell Tags
 
 
