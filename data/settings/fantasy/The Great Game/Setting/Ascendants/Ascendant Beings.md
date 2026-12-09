@@ -56,23 +56,39 @@ Malakim
 * a discoverer of the ascended world, vision-questing etc, complementary to the dream-intoxicant djinn
 	* via meditation, enlightenment, comprehension, apprehension of higher orders, etc
 	* via art?
+	* time? eternity?
+	* merge w/ writer / traveler?
 * 
-* lord of medicine, distiller of immortality, ankh and scarab, scholar of life
+* Lord of Medicine
+	* distiller of immortality, ankh and scarab, scholar of life
+	* shaper of flesh
+	* endurer of privation, of pain, indomitable one
+	* intricate tattoos?
 * 
-* auroras, rainbows, prismatic lord, peacock-phoenix, birds, plumage, mandalas of light, cycles? eyes?
+* Many-Eyed, Plumed Rainbow Lord
+	* auroras, rainbows, prismatic lord, peacock-phoenix, birds, plumage, mandalas of light, cycles? eyes?
 	* farseeing, heimdal-ish?
 	* truth, insight
+	* war god?  strategist, fortress builder; martial arete?
 * 
 * doors and roads, seeker of knowledge, maker of writing, diviner of fate, lord of messengers and heralds
-* maker of maps and chronicles, creator of writing?
+	* maker of maps and chronicles, creator of writing?
 * 
-* recorders of debts, oath-binder, duty-shackler, builder of walls, fortifications, prisons and vaults, punisher of broken laws, vigilant watcher and guard
+* Tallier of Debts
+	* recorders of debts, oath-binder, duty-shackler, builder of walls, fortifications, prisons and vaults, punisher of broken laws, vigilant watcher and guard
 	* herdsman (shepherd aspect?)
+	* merchant? stiker of coins, tallier of possessions
+* 
+* clockmaker, mechanist
+	* constructs, machines
+	* merge w/ oath-binder?
+	* merchant?
 * 
 * Jurdhan's uplifter?
 	* ascended through the veneration of the jurdhan; takes on a cast from that.  a Patron of the Lost and Broken?  Calmer of Turmoil.  Not entirely a normal malakim anymore.
 	* did he ascend in the age of night?  first dawn?
 		* what role did the jurdhan play in the age of night's culmination?  maybe he ascended from those energies?
+		* maybe he remains a quasi-dormant earthly patron
 * 
 
 Djinn
@@ -92,33 +108,39 @@ Djinn
 	* there is a gathering of pirates who worships her, facing her challenges for her rewards
 		* they bury / sink treasures as offerings to her
 * 
-* Storm-Bard
-	* musician of storms and winds, composer and singer, sky singer
+* The Storm-Singers
+	* musicians of storms and winds, composer and singer, sky singer
+	* a trio: drummer (thunder), shamisen/pipa/dulcimer (rain? wind?), horn/pipes (wind? rain?)
+	* emotions evoked: fear (thunder), calm (rain), sadness/melancholy (rain), exuberence (wind), etc
 	* 
-	* also a poet?  calligrapher?
+	* also a poet.  calligrapher in cloud, wind, and lightning strokes
 * 
 * The Green Wanderer
 	* wanderer, landshaper, roamer with beasts, green man, wanderlust, sower of forests, lord of wine and honey (and other substances), (a dream-lord too, from the opium?)
 		* via wine, etc opened the doors to the ascended realms, pioneered the way for vision-questing and ascension; first to reach that world among all the elder races (malakim found their own way, but only after learning it existed from his travels).  he roamed there before any mortal ascended ever set foot within (only the pre-mortal "gods"), knows things about its fundamental nature
 		* freedom aspect?
 * 
-* hunter, stealth, shadow, shapeshifter, trickster
+* The Fire Serpent
+	* the alchemist, jewel-cutter, master of vulcanism, smith and miner, shaper of stone
+	* a scheming fire serpent, yuan-ti, loki-like schemer, trickster, meddler, riddler
+	* refiner of earth's treasures, maker of puzzles and traps to guard his works, alchemist who uses calderas as crucibles, distilling gem veins, etc.
+	* treasures hidden away in clever vaults
+	* 
+	* hydra-like? many-headed? o-rochi?
+	* shapeshifter (a person reflection of alchemy/transmutation)
+	* 
+	* maybe a craftsman and schemer is more appropriate as a malakin?
+* 
+* huntress, stealth, shadow, shapeshifter, trickster, night, moon, stars
 	* cats (large and small)? bast + sekhmet?
 	* thief? or worshiped by thieves but not a thief herself?
 	* territorial ? (guardian aspect?)
-* 
-* the fire serpent
-	* the alchemist, jewel-cutter, master of vulcanism, smith and miner, shaper of stone
-	* a scheming fire serpent, yuan-ti, loki-like schemer, trickster, meddler, riddler
-	* refiner of earth's treasures, maker of puzzles and traps to guard his works
-	* hydra-like? many-headed?
-	* 
-	* maybe a craftsman and schemer is more appropriate as a malakin?
+	* bast + artemis + khonsu
 * 
 * all-father-ish?
 * tribe-maker, god of kinship, hearth and community, giver of war, breaker and remaker of societies, raiser and toppler of kings, esprit de corp, comrades and bloodbrothers, feuds and cattle raiding
 	* he'll need to arise later, this sounds more like a first dawn guy?
-	* ??? merge w/ alchemist?  focus on ring-giving?  maker and gifter of his makings
+	* ??? merge w/ alchemist (or they are siblings?  odin and loki?)  focus on ring-giving?  maker and gifter of his makings
 * 
 * all-mother?
 * 

@@ -1,4 +1,4 @@
-Prophet of the Final Day
+## Prophet of the Final Day
 
 * mapper of fate, navigator toward doom and the end of all things, master of all-devouring time, watcher in / of the wasteland, patron of silence and stillness
 	* dealable, not generally hostile, content to wait
@@ -13,7 +13,8 @@ Prophet of the Final Day
 * 
 * dominions: time, fate, knowledge, death
 
-The Unhallower
+## The Unhallower
+
 * a master of undead, tomb-maker, gourmet of cannibalism, god of vampires, tutor of liches, concierge of mummies, anti-psychopomp, inverter of the cycle of life and death, grand professor of necromancy
 * he basically invented undeath, extrapolating from the nature of ghul as hungry spirts within vessels
 * he showed the way when the ghul first took forms, having begun his study when they still lurked in the depths
@@ -23,7 +24,8 @@ The Unhallower
 
 
 
-Labyrinth Maker
+## Labyrinth Maker
+
 * a craftsman of nightmares, madness, and labyrinths, crafter of puzzleboxes, thief, collector, and hoarder of the treasures of the past
 * 
 * ??? deified through his work in the age of night? (creating nightmares)
@@ -32,19 +34,20 @@ Labyrinth Maker
 * dominions: dream, madness, knowledge, trickery, travel?
 
 
-Pathogenitrix
+## Pathogenitrix
 
 * artist of decay, poison, and disease; gardener of poisonous plants and beasts, designer of torture devices, forger of cruel blades and barbs, cultivator of suffering
 * 
 * deified in the age of twilight?  one of the few ghul to return to the fulcrum world
 	* perhaps brough back, or followed back, dwarven underworld explorers?
 	* brewed many misfortunes for the fey, a well known "devil-like" Adversary that fey heroes struggled against
-		* he could do some horrible shit to malleable gossamer biology
+		* she could do some horrible shit to malleable gossamer biology
 	* maybe enthralled cultists among the dwarves, drawing them into fascination as they studied ghul artifacts and lore
 * 
 * dominions: pain, nature, creation? life? death?
 
-The Twin Dramaturges
+
+## The Twin Dramaturges
 
 * dramaturge of strife, conductor of betrayal and conspiracy, wheels within wheels, breaker of ideals, hopes, and beliefs, the mockery, twister of language
 	* twin gods of this? or brother/sister?
@@ -55,7 +58,10 @@ The Twin Dramaturges
 * 
 * dominions: war, trickery, art, desire
 
-Harbinger of the Turning Age
+
+## Harbinger of the Turning Age
+
+needs a rename, now that Turning Age is an actual age
 
 * actual psychopomp, patron of endings, giver of mercy, shedder of skins, the dross-consuming-flame, lord of the turning age, maker of ways for new things, sower of ashes to enrich the soil
 	* shiva-like, actually benevolent in many ways; thus on the outs with the other ghul some of the time, but not always

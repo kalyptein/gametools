@@ -8,6 +8,7 @@
 - ??? When a new fey arises who is "young" (not forked from a mature fey), other fey will take on a parent-like role (faerie god-parents, if you will), guiding, providing, and teaching the new fey, with similar bonds of emotion, duty, affiliation, etc. These "parents" can be any group, lone, duo, trio, group; male, female, etc.
 - Some fey lean toward a particular gender and don't readily change, some are very fluid and changes often.
 	- there might be some practical matter to this, not just aesthetics?  Maybe the fey found that women had a closer tie to the celestial magics (sun, moon, stars), and this impacted their culture (or maybe women -> moon, men -> sun, both/neither -> stars?  Thus the court of the sun leans patriarchal, the court of the moon matriarchal, and the court of stars neither)
+- fey in the age of twilight were generally ageless.  in current ages, its harder to renew oneself; life wears at the edges, creating something kind of like age.  it's unpredictable in its effects and advancement (might harden one like an old tree, gradually dissociate the mind, or weaken like mortal age).  pain, sorrow, etc can pile it on suddenly and unexpectedly.  it can be ultimately terminal (perhaps leaving behind a tree, statue, stone, echoing song, etc)
 
 Gossamer
 * the substance of Twilight, matter and flesh

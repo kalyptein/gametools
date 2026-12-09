@@ -149,6 +149,7 @@
 	* manifesting in the material world to create a swath of destruction until stopped
 	* it can't be destroyed for good, being ascended, it just returns to the higher realm to rest and begin to build up anew.
 * its cultists prospect within its body for tools and resources to further its aims, or forge ruin-constructs from it, or cultivate its brood-elementals, unleashing them to cause destruction to progress the moment when it itself can manifest once more
+	* they may ritually trade, getting lost secrets or relics from its halls, in return for sufficiently large offerings of destroyed cities, etc to repay the loss to it.
 
 ### The Gate of Flesh
 
@@ -162,7 +163,7 @@
 ### Chatelaine Soma
 
 * Chatelaine Bliss ???
-* ??? face-stealer, voice-stealer, enslaver by beauty / pleasure / obsession / addiction?  mind-warping music? corrosive whispers
+* ??? face-stealer, voice-stealer, enslaver by beauty / pleasure / obsession / addiction?  mind-warping music? corrosive whispers, vampiric (feeds on minds, youth, emotion, soul, etc)
 * ruled a city (or many), a "sanctuary" for mortals in the Age of Night, it drew on their collective effort to grow strong
 * maybe kind of vampiric, a parasitic aristocrat that uses the labor of those below, held in awe at its greatness?
 * 
