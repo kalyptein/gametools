@@ -51,8 +51,10 @@
     "//SL10 - Hold of the Sun-Scarred Knights",
     "//World",
     "//World/World/Chronicle",
+    "//Level 9 - Floor of the Great Chasm",
     "//Level 6 - Troll Lifts & Arena",
-    "/"
+    "/",
+    "//Level 8 - Nether Reaches"
   ],
   "expandFolderOnClick": true,
   "spacesFolder": "Tags",

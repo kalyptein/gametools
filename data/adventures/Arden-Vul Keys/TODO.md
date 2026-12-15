@@ -202,6 +202,9 @@ Arden Vul system
 		* Also, a threat they pose?  Some larger goal they're working towards within the empire?
 
 
+* Put the new rudishva portraits into service
+	* Melok-Ri, Isoc-Crix, Psalor-Ki, Arena Master, etc
+
 * Below Lower
 	* Level 6
 		* entities
@@ -229,19 +232,29 @@ Arden Vul system
 			* -167 (Gimon the bat-creature? raven-creature?)
 		* dressing
 			* -44
-			* -68, -73, -75, -76, -77, -78, -79, -80
+			* -68
+			* -79, -80
 			* -81, -82, -85, -86, -90, -96
 			* -118, -119, -120, -121, -122
 			* -129
 		* Goblin artist's treasure map to Callista of Level 6
+			* try a quick AI style conversion of a snippet of the map?
 
 * Below Depths
 	* Level 7
 		* entities
 		* dressing
 	* Level 8
+		* images
+			* vorantes demon (normal and greater)
 		* entities
+			* -5 nicetas's bandits
+			* -8 shadows, -14, -15, -16, -18, -19, -20
+			* proceed from 8-21
 		* dressing
+			* -4, -5
+			* -8, -15
+			* proceed from 8-21
 	* SL 13
 		* redo some of the trials?
 	* SL-10 a & b
@@ -279,17 +292,22 @@ Arden Vul system
 			* -9 to -23, -25
 			* -26, -27, -28, -29
 	* Level 9
-		* map edit
-			* 9-56
-				* remove the one-way door and passage to 9-56; it's only accessed via teleportation (pillars or circlet).
+		* images
+			* Prayaska, Lithiric, Geldaka
+			* various Priscians (generic war mage and conversus)
 		* entities
 			* where did Khalid land?
-		* dressing
-	* Level 10
-		* redo (to scale) inset of ziggurat interior, walls; ensure the inset is entirely inside the map area (not overhanging into the border)
-		* entities
-		* dressing
+			* 
+			* -22 (Prayaska, Lithiric), -26 (Geldaka)
+			* -31 (priscians)
+			* - 59a (conversus), -60, -61, -62, -63, -63a, -64, -64a 
 
+	* Level 10
+		* image
+			* Kauket
+		* place more biolumenscent "invisibility revealing lamps" around the level
+			* they don't work based on invisibility, they just create a bioluminescent acidic fiz on contact with non-fish and amphibian animal tissue.  there is a thin, physical airborne bacterial mist around the pods.  1 hp/round within the cloud, and clearly outlined
+		* configure ziggurat battle (-32, -33, -34, -35, -36)
 
 
 
