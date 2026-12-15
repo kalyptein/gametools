@@ -12,3 +12,8 @@ The Seven Cities / the Alliance of Hell
   
 
 - Devils can be made from any mortal race (dwarf, elf, etc) though most are human-derived.
+
+
+- The hell-nation calls cambions "the crowned"
+	- the mark of cambions is horns, something they all have  
+

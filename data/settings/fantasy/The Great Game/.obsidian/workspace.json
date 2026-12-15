@@ -81,12 +81,14 @@
             "id": "b257f81ceaec7308",
             "type": "leaf",
             "state": {
-              "type": "mk-space",
+              "type": "markdown",
               "state": {
-                "path": "Setting/Bestiary/Mortals"
+                "file": "Cosmology/The Unseen World.md",
+                "mode": "source",
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "Mortals"
+              "title": "The Unseen World"
             }
           },
           {
@@ -95,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Setting/Ascendants/Ascendant Beings.md",
+                "file": "Setting/Bestiary/Mortals/Humans.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ascendant Beings"
+              "title": "Humans"
             }
           },
           {
@@ -146,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -178,7 +180,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "witch-",
+                "query": "hell",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -203,7 +205,7 @@
             }
           },
           {
-            "id": "df18608c33085278",
+            "id": "3ff7ab2e7debe06d",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -279,7 +281,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Setting/Bestiary/Mortals/Mortals.md",
+                "file": "Setting/Bestiary/Mortals/Humans.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -306,8 +308,15 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "cd0c2a2275d3bb92",
+  "active": "9ad8709194acf5b8",
   "lastOpenFiles": [
+    "Cosmology/The Unseen World.md",
+    "Setting/Bestiary/Mortals/Cambions.md",
+    "Setting/History/The Turning Age.md",
+    "Setting/Bestiary/Mortals/Humans.md",
+    "Setting/Ascendants/Ascendant Beings.md",
+    "Setting/Bestiary/Mortals/Fey.md",
+    "Setting/Bestiary/Mortals/Mortals.md",
     "Setting/Bestiary/Others.md",
     "Setting/Bestiary/Elder Races/Elder Races.md",
     "Setting/Bestiary/Elder Races",
@@ -316,25 +325,18 @@
     "Setting/Bestiary/Elder Races/The Elder Races.md",
     "Setting/Bestiary/Demons.md",
     "Setting/Ascendants/Demon Princes.md",
-    "Setting/Ascendants/Ascendant Beings.md",
     "Setting/Bestiary/Elder Races/Djinn.md",
     "Setting/Bestiary/Elder Races/Ghūl.md",
     "Setting/Ascendants/Malakim Ascendants.md",
     "Setting/Bestiary/Elder Races/Malākim.md",
     "Setting/Ascendants/Ghul Ascendants.md",
     "Cosmology/Power.md",
-    "Setting/History/The Turning Age.md",
     "Setting/History/The Age of the First Dawn.md",
     "Setting/Bestiary/Oracles.md",
     "Setting/History/The Age of Night.md",
     "Setting/The World/The Underworld.md",
     "Setting/The World/The Heavens.md",
     "Setting/History/Timeline.md",
-    "Setting/Mortals/Dwarves.md",
-    "Setting/Mortals/Goblins.md",
-    "Setting/Mortals/Orcs.md",
-    "Cosmology/The Unseen World.md",
-    "Setting/Mortals/Fey.md",
     "Setting/History",
     "Setting/Ascendants",
     "Setting/The World",

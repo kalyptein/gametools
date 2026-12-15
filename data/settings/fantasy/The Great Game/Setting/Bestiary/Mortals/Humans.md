@@ -1,5 +1,43 @@
 
-## Humans
+
+- multiple human cultures/races in the isles of the Horizon?  they become sources for multiple ur-civilizations in the world
+
+* There is the legend of the N human nations / tribes, said to be the original human societ(ies) out in the Horizon.
+	* these tribes are the N human ethnic / cultural roots
+	* they all sailed into the world, but not always together, landing and founding new societies and kingdoms
+	* out in the horizon, they are assumed to have intermixed, as there has always been some of that, even in otherwise ethnically homogeneous societies in the Fulcrum World.
+* not every modern society "remembers" all this, buried under their own legends and histories.
+	* some societies might actually have been planted by later immigrants from the Horizon, and no one realizes it
+* the original homes in the Horizon might still be there
+	* there are humans inhabiting many islands of the Horizon?
+	* explorers seek those fabled homes; stories run wild with tales of their grandeur, but none of them are truly verifiable
+* the First City was legendary for its size, power, and glories, and for its very multicultural, imperial population.
+	* its culture, language, etc might be first among equals due to this history and its seeding of so many new kingdoms, but it wasn't really the only (or even first) city.
+
+ethnicities
+* african
+	* north and sub-saharan?
+	* reference SotD for ethnotypes?
+* 
+* celtic
+* nordic / slavic / germanic
+* 
+* east asian
+* 
+* greek / latin / mediterranean / hispanic
+* arab / turk / persian
+* 
+* pacific islander
+* 
+* central asian / siberian
+* 
+* southeastern asian (indian, malaysian, indonesian)
+* 
+* american
+
+
+
+
 
 - legends say humans came to the world, sailing from over the sea. perhaps they originated on an isle within the Horizon?
 - humans are known for society building (civilization or nomadic/barbaric), animal taming, and sailing

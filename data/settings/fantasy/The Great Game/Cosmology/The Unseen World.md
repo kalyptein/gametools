@@ -371,6 +371,16 @@ The Eternal City?
     - Control Lust: dominance
     - Safety: paranoid need to escape all harm, all consequence, all pain; can lead to unhinged preemptive action to prevent perceived threat
 
+- hell is a religion/ethos, a biome, and a nation
+- the Hell religion preaches the Second Dawn and a New City (reflecting their god's origin as a survivor from the First City sack), with each of the Seven? Nine? Cities of Hell being a reflection of that glorious future made manifest
+	- A Second Dawn which will restore "humanity" to its proper place, as the embers of its civilization are grown cold.  
+- their god is named something like The Morninglord or the Dawnbringer.  shades of Morningstar and Lightbringer  
+
+- the "seven deadly vices"
+	- compassion (wrath), temperance (gluttony), selflessness (envy), humility (pride), generosity (greed), contentment (sloth), and loyalty (lust)
+	- these lead one from the true path, they make cambions turn their back on their birthright, traitor to their nation and god
+- The hell-nation calls cambions "the crowned", the mark of cambions is horns, something they all have
+
   
 
 - The court of Hell is a vast Iron Tower, a Tower of Babel, fractally spiraling up into the sky like Enir-Elim. It requires ever more foundations in the material world to support it; the Seven Cities and each new temple and sin-cult.
