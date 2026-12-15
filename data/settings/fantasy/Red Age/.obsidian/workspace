@@ -1,0 +1,268 @@
+{
+  "main": {
+    "id": "a26373fedd047310",
+    "type": "split",
+    "children": [
+      {
+        "id": "fc94752b4b48f61c",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Chronicle/7) The Plague Months.md",
+            "mode": "source",
+            "source": false
+          }
+        },
+        "pane-relief:history-v1": {
+          "pos": 0,
+          "stack": [
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Rules/Expeditions.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"scroll\":0}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Rules/Site List.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":37.63200173686496}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":110,\"ch\":101},\"to\":{\"line\":110,\"ch\":101}},\"scroll\":98.75087229588276}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/6) Return to Traitor's End.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"scroll\":0}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"scroll\":150.24703419399862}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sites/Flooded Tower.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"scroll\":216.9357990230286}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/0) Plot Threads.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":9,\"ch\":29},\"to\":{\"line\":9,\"ch\":29}},\"scroll\":0}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":59,\"ch\":0},\"to\":{\"line\":59,\"ch\":0}},\"scroll\":50.209726443769}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/4) Winter in Cistern.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":298,\"ch\":19},\"to\":{\"line\":298,\"ch\":7}},\"scroll\":296.63048198002605}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":79,\"ch\":18},\"to\":{\"line\":79,\"ch\":18}},\"scroll\":64.3835486920895}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/Calendar.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":61,\"ch\":39},\"to\":{\"line\":60,\"ch\":1}},\"scroll\":54.74877878576413}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":52,\"ch\":36},\"to\":{\"line\":52,\"ch\":36}},\"scroll\":119.27494766224703}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/0) Plot Threads.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":0},\"to\":{\"line\":6,\"ch\":0}}}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":52,\"ch\":0},\"to\":{\"line\":52,\"ch\":0}},\"scroll\":38.98534542916958}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/Calendar.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"scroll\":0}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":59.37988505747126}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/Calendar.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"cursor\":{\"from\":{\"line\":61,\"ch\":39},\"to\":{\"line\":60,\"ch\":1}},\"scroll\":50.49685973482205}"
+            },
+            {
+              "leaf": "fc94752b4b48f61c",
+              "group": null,
+              "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Chronicle/7) The Plague Months.md\",\"mode\":\"source\",\"source\":false}}",
+              "eState": "{\"scroll\":59.37988505747126}"
+            }
+          ]
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5a6561c098c587dc",
+    "type": "split",
+    "children": [
+      {
+        "id": "55647c00e9838899",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56879dcd4f05480f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            },
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": []
+            }
+          },
+          {
+            "id": "ff43522769d73451",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            },
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": []
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 256
+  },
+  "right": {
+    "id": "3961049fb7450926",
+    "type": "split",
+    "children": [
+      {
+        "id": "d26a2b72d4b54bd9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7399944d5c70cf93",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Chronicle/7) The Plague Months.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            },
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": []
+            }
+          },
+          {
+            "id": "4f1ddc762919d7ab",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Chronicle/7) The Plague Months.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            },
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": []
+            }
+          },
+          {
+            "id": "1baa22da08324b98",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {}
+            },
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": []
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "fc94752b4b48f61c",
+  "lastOpenFiles": [
+    "Rules/Expeditions.md",
+    "Rules/Site List.md",
+    "Chronicle/7) The Plague Months.md",
+    "Chronicle/6) Return to Traitor's End.md",
+    "Sites/Flooded Tower.md",
+    "Chronicle/0) Plot Threads.md",
+    "Chronicle/4) Winter in Cistern.md",
+    "Chronicle/Calendar.md",
+    "Chronicle/5) Springtime for Camargo.md",
+    "Chronicle/3) New Events.md"
+  ]
+}
