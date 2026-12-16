@@ -1,4 +1,23 @@
 
+## Still to port from Scrivener
+
+* Atlas
+	* Brine Maze
+	* Eastern Cinders
+	* Sea of Pyres
+* History & People
+* Gods & Titans
+* Bestiary
+* Chronicle
+* Rules
+	* in general
+	* Encounter & Events
+	* Expeditions
+	* Seafaring
+
+
+
+
 
 great powers
 
@@ -364,3 +383,57 @@ The SAVAGE CANAL
 The HARBOUR of STEEL
 
 
+
+
+
+## Brain Storming Junk-Drawer
+
+- sea of ink: vast subterranean structures of the yellow age city, sewers, pipelines, etc.  there's a sea of black oil, births mutants and creatures, might be alive or have leviathans or aboleth living in it.  a sunless sea / oil or rock milk reservoir.  once a resource used to fuel the city, feedstock, etc.
+
+- soul chambers: like computer servers, big room sized vessels, you upload your soul into them and interact with the mini-afterlife.  used to be comm lines between them, but they are mostly severed, so you have to go in person.  might contain gestalt god AIs, or howling madness of souls captured during the mass death and fused into an abomination, or inhabited by star demons.  attended by soul-hacker cults.
+- burning ley lines: artificial and natural ley lines used to channel power, now glutted and unstable with the power of the mass dead (Rifts style), searing rivers of liquid energy across the land, hard to cross.  megalith stations designed to tap them are arcing craziness, infested with wild elementals
+- a dungeon that is a place where many layers of ruins and structures have built on top of each other for ages.  then a cataclysm punches a hole deep into it, creating a shaft with access to many layers as you descend.  a meteor strike?  death beam?  reactor meltdown?  what's at the bottom?- maybe this is on an island in the pyre sea hit by a fragment of the meteor?
+
+- a magical, green age "internet" plane of runes and living spells to netrun in
+
+
+
+The Abhorrent Weapons, made in the Yellow Age for the Great Wars
+- zehir serpent: venom-made serpent-men cultists
+- the sphere of annihilation
+- the infernal machine of lum the mad
+- the rod of seven parts
+- book of vile darkness / libram of ineffable damnation
+- codex of infinite planes (worlds?)
+
+
+
+
+Dungeons To Use
+- spire of sarpedon the shaper submerged in the town mega-cistern?
+
+- Barrowmaze
+- Rappan Athuk
+- Castle Xyntillian
+- Caverns of Thracia
+- Yoon-Suin (old city, various microsites, in-town city stuff, etc)
+- Hot Springs Island (since this has crystals, maybe put it in the crystal tangle?)  maybe save this for a Polity of Salt?
+- Through Ultan's Door bits as ruined sections of Land Behind the Wind?
+- Sky-Blind Spire (elven fey-thieves in the blue cloaks, yellow age mage made it, can drain the lake spirit for wishes, or command it and gain the tower as a base w/ a source of water and wyrd guardians)
+- Hidden Tomb of Slaggoth the Necromancer
+- The Gardens of Ynn
+- The Stygian Library
+- Hidden Tomb of Slaggoth the Necromancer
+- Anomalous Subsurface Environment
+- Narcosa
+- Forbidden Caverns of Archaia
+- Black City?
+- Castle of the Mad Archmage
+- Stonehell
+l- Castle Gargantua
+- The Halls Untoward
+- The Stygian Library
+- Highfell
+- Alexandrian mage mage dungeon (pdf on phone)
+- Alexandrian complex of zombies (pdf on phone)
+- Slumbering Ursine Dunes?  Misty Isles of Eld? Fever-dreaming Marlinko?
